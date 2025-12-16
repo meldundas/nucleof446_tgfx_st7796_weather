@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.26.0">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1" />
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_0ZFB" Alignment="Left" TypographyId="Weather">
+        <Translation Language="GB"></Translation>
+      </Text>
+      <Text Id="__SingleUse_W9MH" Alignment="Left" TypographyId="Weather">
+        <Translation Language="GB"></Translation>
+      </Text>
+      <Text Id="__SingleUse_VFRY" Alignment="Left" TypographyId="Weather">
+        <Translation Language="GB"></Translation>
+      </Text>
+      <Text Id="__SingleUse_Z9AB" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">lx</Translation>
+      </Text>
+      <Text Id="__SingleUse_C83P" Alignment="Left" TypographyId="SevenSeg30">
+        <Translation Language="GB">1234</Translation>
+      </Text>
+      <Text Id="__SingleUse_F9HA" Alignment="Right" TypographyId="SevenSeg30">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_UYVQ" Alignment="Left" TypographyId="SevenSeg">
+        <Translation Language="GB"></Translation>
+      </Text>
+      <Text Id="__SingleUse_ITKL" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">mb&#10;</Translation>
+      </Text>
+      <Text Id="pressure" Alignment="Left" TypographyId="SevenSeg30">
+        <Translation Language="GB">1000</Translation>
+      </Text>
+      <Text Id="__SingleUse_BYG8" Alignment="Left" TypographyId="SevenSeg30">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="ARGB" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">FFFF0000</Translation>
+      </Text>
+      <Text Id="__SingleUse_7NPE" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">%</Translation>
+      </Text>
+      <Text Id="humidity" Alignment="Left" TypographyId="SevenSeg30">
+        <Translation Language="GB">46</Translation>
+      </Text>
+      <Text Id="__SingleUse_G84W" Alignment="Left" TypographyId="SevenSeg30">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="temperature" Alignment="Left" TypographyId="SevenSeg30">
+        <Translation Language="GB">22.5</Translation>
+      </Text>
+      <Text Id="__SingleUse_SQQY" Alignment="Center" TypographyId="SevenSeg75">
+        <Translation Language="GB">&lt;value&gt;°</Translation>
+      </Text>
+      <Text Id="sliderValue" Alignment="Left" TypographyId="Orbitron">
+        <Translation Language="GB">60</Translation>
+      </Text>
+      <Text Id="__SingleUse_B5MP" Alignment="Left" TypographyId="SevenSeg">
+        <Translation Language="GB">100</Translation>
+      </Text>
+      <Text Id="__SingleUse_CF72" Alignment="Left" TypographyId="SevenSeg">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_TFNS" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Menu Element &lt;value&gt;</Translation>
+      </Text>
+      <Text Id="Counter" Alignment="Left" TypographyId="Large">
+        <Translation Language="GB">00</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7a" />
+    <Typography Id="Large" Font="verdana.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7a" />
+    <Typography Id="Small" Font="verdana.ttf" Size="10" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Orbitron" Font="Orbitron-Regular.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x20-0x7a" />
+    <Typography Id="SevenSeg" Font="SevenSegment.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x30-0x39" />
+    <Typography Id="SevenSeg30" Font="SevenSegment.ttf" Size="30" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="'.'" WildcardCharacterRanges="0x30-0x39" />
+    <Typography Id="SevenSeg50" Font="SevenSegment.ttf" Size="50" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="'.'" WildcardCharacterRanges="0x30-0x39" />
+    <Typography Id="SevenSeg75" Font="SevenSegment.ttf" Size="75" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="'.'" WildcardCharacterRanges="0x30-0x39" />
+    <Typography Id="Weather" Font="weathericons-regular-webfont.ttf" Size="50" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+  </Typographies>
+</TextDatabase>

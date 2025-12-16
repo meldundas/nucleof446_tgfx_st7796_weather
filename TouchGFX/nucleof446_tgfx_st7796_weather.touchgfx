@@ -1,0 +1,387 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "screen",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "background",
+            "Y": -80,
+            "Width": 480,
+            "Height": 480,
+            "RelativeFilename": "__generated\\glass_theme_images_backgrounds_480x480_gradient_layers.png"
+          },
+          {
+            "Type": "ImageProgress",
+            "Name": "imageProgress",
+            "X": 100,
+            "Y": 255,
+            "Width": 280,
+            "Height": 65,
+            "LockPosition": true,
+            "FileNameProgress": "hor_therm_progress.png",
+            "AnchorAtZero": true,
+            "Direction": "Right",
+            "FileNameBackground": "hor_therm_bg.png",
+            "IndicatorPositionX": 17,
+            "IndicatorPositionY": 16,
+            "IndicatorPositionWidth": 280,
+            "IndicatorPositionHeight": 18,
+            "ProgressRangeMax": 100,
+            "ProgressInitialValue": 60
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 120,
+            "Y": 227,
+            "Width": 9,
+            "Height": 20,
+            "TextId": "__SingleUse_CF72",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 163,
+              "Green": 247,
+              "Blue": 7
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1_1",
+            "X": 341,
+            "Y": 227,
+            "Width": 27,
+            "Height": 20,
+            "TextId": "__SingleUse_B5MP",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 163,
+              "Green": 247,
+              "Blue": 7
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textTemperature",
+            "X": 134,
+            "Y": 93,
+            "Width": 212,
+            "Height": 94,
+            "TextId": "__SingleUse_SQQY",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 163,
+              "Green": 247,
+              "Blue": 7
+            },
+            "Wildcard1": {
+              "TextId": "temperature",
+              "UseBuffer": true,
+              "BufferSize": 8
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textHumidity",
+            "X": 223,
+            "Y": 216,
+            "Width": 28,
+            "Height": 31,
+            "TextId": "__SingleUse_G84W",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 163,
+              "Green": 247,
+              "Blue": 7
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "humidity",
+              "UseBuffer": true,
+              "BufferSize": 6
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea3",
+            "X": 254,
+            "Y": 221,
+            "Width": 22,
+            "Height": 20,
+            "TextId": "__SingleUse_7NPE",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 163,
+              "Green": 247,
+              "Blue": 7
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textPressure",
+            "X": 205,
+            "Y": 18,
+            "Width": 56,
+            "Height": 31,
+            "TextId": "__SingleUse_BYG8",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 163,
+              "Green": 247,
+              "Blue": 7
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "pressure",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea4",
+            "X": 266,
+            "Y": 29,
+            "Width": 31,
+            "Height": 40,
+            "TextId": "__SingleUse_ITKL",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 163,
+              "Green": 247,
+              "Blue": 7
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "Image",
+            "Name": "up",
+            "X": 304,
+            "Y": 8,
+            "Width": 50,
+            "Height": 50,
+            "Visible": false,
+            "RelativeFilename": "__generated\\icon_theme_images_navigation_arrow_upward_50_50_A3F707.svg.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "down",
+            "X": 304,
+            "Y": 7,
+            "Width": 50,
+            "Height": 50,
+            "Visible": false,
+            "RelativeFilename": "__generated\\icon_theme_images_navigation_arrow_downward_50_50_A3F707.svg.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea5",
+            "X": 254,
+            "Y": 57,
+            "Width": 27,
+            "Height": 20,
+            "TextId": "__SingleUse_UYVQ",
+            "TextRotation": "0",
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "lux",
+            "X": 390,
+            "Y": 272,
+            "Width": 56,
+            "Height": 31,
+            "TextId": "__SingleUse_F9HA",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 163,
+              "Green": 247,
+              "Blue": 7
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_C83P"
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea6",
+            "X": 454,
+            "Y": 293,
+            "Width": 17,
+            "Height": 20,
+            "TextId": "__SingleUse_Z9AB",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 163,
+              "Green": 247,
+              "Blue": 7
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "wi_day_rain",
+            "X": 37,
+            "Y": 34,
+            "Width": 70,
+            "Height": 66,
+            "Visible": false,
+            "TextId": "__SingleUse_VFRY",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 163,
+              "Green": 247,
+              "Blue": 7
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "wi_day_sunny",
+            "X": 45,
+            "Y": 33,
+            "Width": 55,
+            "Height": 66,
+            "Visible": false,
+            "TextId": "__SingleUse_W9MH",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 163,
+              "Green": 247,
+              "Blue": 7
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "wi_day_cloudy",
+            "X": 37,
+            "Y": 34,
+            "Width": 70,
+            "Height": 66,
+            "Visible": false,
+            "TextId": "__SingleUse_0ZFB",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 163,
+              "Green": 247,
+              "Blue": 7
+            },
+            "AutoSize": true
+          }
+        ],
+        "Interactions": [],
+        "CustomActions": [
+          {
+            "Name": "action1"
+          },
+          {
+            "Name": "action2"
+          },
+          {
+            "Name": "action3"
+          },
+          {
+            "Name": "action4"
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [
+      {
+        "Name": "MenuElement",
+        "Width": 390,
+        "Height": 70,
+        "Components": [
+          {
+            "Type": "TextArea",
+            "Name": "text",
+            "X": 93,
+            "Y": 23,
+            "Width": 151,
+            "Height": 20,
+            "TextId": "__SingleUse_TFNS",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 5
+            }
+          },
+          {
+            "Type": "Image",
+            "Name": "icon",
+            "X": 34,
+            "Y": 17,
+            "Width": 36,
+            "Height": 36,
+            "RelativeFilename": "icon00.png"
+          }
+        ],
+        "Interactions": []
+      }
+    ],
+    "Name": "nucleof446_tgfx_st7796_weather",
+    "Resolution": {
+      "Width": 480,
+      "Height": 320
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "screen",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bppSerialFlash"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 480,
+        "Height": 320
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bppSerialFlash": {
+        "Id": "LCD16bppSerialFlash",
+        "IsEnabled": false
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32F4",
+    "SubFamily": "STM32F446",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m4",
+    "ProjectFile": "../nucleof446_tgfx_st7796_weather.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": []
+  },
+  "Version": "4.26.0"
+}
